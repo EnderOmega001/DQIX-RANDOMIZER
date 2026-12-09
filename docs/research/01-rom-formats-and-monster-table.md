@@ -178,8 +178,7 @@ Format: `u32 count = 438`, then **438 records of 132 bytes**.
                                         (LATER: common drop item, §80)
 +0x06  u16   string id: description?    range ~13000-22300
                                         (LATER: rare drop item, §80)
-+0x08  u16   EXPERIENCE given
-+0x0A  u16   flag, values {0, 1, 3}
++0x08  u32   EXPERIENCE given (high half non-zero for 67 records, max 240 000)
 +0x0C  u16   GOLD given
 +0x0E  u16   constant 0
 +0x10  u16   ?
